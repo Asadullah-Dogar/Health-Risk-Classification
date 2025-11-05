@@ -2,7 +2,7 @@
 
 ## Project Information
 **Project Name:** Diabetes Risk Prediction using Machine Learning  
-**Roll No:** [Your Roll Number Here]  
+**Roll No:** 22F-BSAI-53  
 **Date:** November 5, 2025
 
 ---
@@ -207,7 +207,7 @@ pip install -r requirements.txt
 
 ## 👤 Author
 
-**Roll No:** [Your Roll Number]  
+**Roll No:** 22F-BSAI-53  
 **Course:** Machine Learning Lab  
 **Assignment:** Open Ended Lab - Health Risk Classification
 
